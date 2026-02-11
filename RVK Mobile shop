@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RVK Mobile Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #005fa3;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    footer {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>RVK Mobile Service</h1>
+    <p>Your trusted mobile repair & service center</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At RVK Mobile Service, we provide expert mobile repair, accessories, and sales. 
+       Our mission is to deliver fast, reliable, and affordable service to our customers.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Mobile Repair & Maintenance</li>
+      <li>Screen Replacement</li>
+      <li>Battery Replacement</li>
+      <li>Software Updates & Unlocking</li>
+      <li>Accessories Sales</li>
+    </ul>
+  </section>
+
+  <section id="products">
+    <h2>Products</h2>
+    <p>We offer a wide range of mobile phones and accessories. Visit our shop to explore the latest models.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: RVK Mobile Service, Tiruchirappalli, Tamil Nadu</p>
+    <p>📞 Phone: +91-9876543210</p>
+    <p>💬 WhatsApp: +91-9876543210</p>
+    <p>✉️ Email: rvkmobileservice@example.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 RVK Mobile Service. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
